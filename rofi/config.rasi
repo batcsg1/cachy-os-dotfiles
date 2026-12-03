@@ -6,7 +6,7 @@ configuration {
     display-run: "Run";
     display-window: "Window";
     drun-display-format: "{name}";
-    font: "Iosevka Nerd Font 12";
+    font: "GeistMono Nerd Font Mono 12";
     sidebar-mode: false;
     hover-select: true;
     me-select-entry: "MousePrimary";

@@ -51,11 +51,10 @@
 }
 
 window#waybar {
-    background: alpha(@nord0, 0.85);
+    /* nord0 darkened with a slight black overlay */
+    background: alpha(mix(@nord0, #000000, 0.3), 0.5);
     color: @nord4;
-    border-bottom: 2px solid transparent;
-    border-image: linear-gradient(90deg,
-        #8FBCBB, #88C0D0, #81A1C1, #5E81AC, #B48EAD, #81A1C1, #88C0D0) 1;
+    border: none;
 }
 
 tooltip {

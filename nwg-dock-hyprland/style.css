@@ -11,7 +11,8 @@
 
 window {
     background: alpha(@nord0, 0.85);
-    border: 2px solid @nord8;
+    border: none;
+    border-bottom: 2px solid @nord8;
     border-radius: 0;
 }
 

@@ -38,6 +38,7 @@ local menu = "wofi --show drun"
 local browser = "brave-origin-nightly --force-device-scale-factor=1.1"
 local lock = "hyprlock"
 local managementMenu = "~/.config/wofi/powermenu.fish"
+local dock = "nwg-dock-hyprland -d -i 32 -mb 10 -hd 0 -c 'wofi --show drun'"
 -------------------
 ---- AUTOSTART ----
 -------------------
@@ -51,6 +52,7 @@ hl.on("hyprland.start", function()
 	--   hl.exec_cmd(terminal)
 	--   hl.exec_cmd("nm-applet")
 	hl.exec_cmd("waybar")
+	hl.exec_cmd(dock)
 	hl.exec_cmd("sleep 1 && hyprpaper")
 	hl.exec_cmd("sleep 2 && hyprflow restore")
 	hl.exec_cmd("openrgb -p rog")

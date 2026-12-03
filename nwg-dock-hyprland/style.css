@@ -1,0 +1,47 @@
+/* Nord — matches waybar */
+@define-color nord0  #2E3440;
+@define-color nord1  #3B4252;
+@define-color nord3  #4C566A;
+@define-color nord4  #D8DEE9;
+@define-color nord8  #88C0D0;
+
+* {
+    font-family: "GeistMono Nerd Font Mono", monospace;
+}
+
+window {
+    background: alpha(@nord0, 0.85);
+    border: 2px solid @nord8;
+    border-radius: 0;
+}
+
+#box {
+    padding: 6px;
+}
+
+/* underline on the focused app */
+#active {
+    border-bottom: 2px solid @nord8;
+}
+
+button, image {
+    background: none;
+    border-style: none;
+    box-shadow: none;
+    color: @nord4;
+}
+
+button {
+    padding: 4px;
+    margin: 0 3px;
+    font-size: 12px;
+    border-radius: 0;
+}
+
+button:hover {
+    background-color: alpha(@nord3, 0.6);
+}
+
+button:focus {
+    box-shadow: none;
+}

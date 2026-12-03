@@ -38,7 +38,7 @@ local menu = "wofi --show drun"
 local browser = "brave-origin-nightly --force-device-scale-factor=1.1"
 local lock = "hyprlock"
 local managementMenu = "~/.config/wofi/powermenu.fish"
-local dock = "nwg-dock-hyprland -x -i 32 -mb 10 -ico /usr/share/icons/cachyos.svg -lp start -c 'wofi --show drun'"
+local dock = "nwg-dock-hyprland -x -i 24 -mb 10 -ico /usr/share/icons/cachyos.svg -lp start -c 'wofi --show drun'"
 -------------------
 ---- AUTOSTART ----
 -------------------
